@@ -7,7 +7,15 @@ inotify-tools 3.14 is the latest version, released on the 7th of March 2010.
 
 Quick links: mailing list, download, Github project page, e-mail author, e-mail maintainer.
 
-    1. [Getting inotify-tools](https://github.com/rvoicilas/inotify-tools/wiki#getting)
+   * [Getting inotify-tools](https://github.com/rvoicilas/inotify-tools/wiki#getting)
+   * [News](https://github.com/rvoicilas/inotify-tools/wiki#news)
+   * [Info](https://github.com/rvoicilas/inotify-tools/wiki#info)
+   * [Related Software](https://github.com/rvoicilas/inotify-tools/wiki#related)
+
+# Getting inotify-tools
+You can [download inotify-tools ](http://github.com/downloads/rvoicilas/inotify-tools/inotify-tools-3.14.tar.gz) and compile and install it the usual way.
+
+
 
 
 
